@@ -1,0 +1,6 @@
+{
+  "name": "Simani Real Estate Services",
+  "description": "Trusted real estate services in Kitutu Chache North, Kenya — property inquiries, residential and commercial advisory, land opportunities, and client support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

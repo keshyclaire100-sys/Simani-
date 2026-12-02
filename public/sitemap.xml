@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><changefreq>weekly</changefreq></url>
+  <url><loc>/about</loc><changefreq>monthly</changefreq></url>
+  <url><loc>/properties</loc><changefreq>daily</changefreq></url>
+  <url><loc>/services</loc><changefreq>monthly</changefreq></url>
+  <url><loc>/gallery</loc><changefreq>monthly</changefreq></url>
+  <url><loc>/faqs</loc><changefreq>monthly</changefreq></url>
+  <url><loc>/contact</loc><changefreq>monthly</changefreq></url>
+  <url><loc>/privacy-policy</loc><changefreq>yearly</changefreq></url>
+  <url><loc>/terms</loc><changefreq>yearly</changefreq></url>
+</urlset>
